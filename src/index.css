@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+}
+
+.app {
+  text-align: center;
+}
+
+.board-row {
+  display: flex;
+}
+
+.square {
+  width: 60px;
+  height: 60px;
+  font-size: 24px;
+  margin: 4px;
+  cursor: pointer;
+}
+
+.square.winner {
+  background-color: yellow;
+}
+
+.controls {
+  margin-top: 20px;
+}
